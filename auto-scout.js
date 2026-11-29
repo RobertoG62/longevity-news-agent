@@ -227,8 +227,10 @@ async function summarizeWithClaude(items) {
       "anthropic-version": "2023-06-01",
     },
     body: JSON.stringify({
-      model: "claude-sonnet-4-5-20250929",
-      max_tokens: 8192,
+      // claude-sonnet-4-5-20250929 retired on 30.11.2026. Sonnet 5.5 thinks by default,
+      // and thinking counts toward max_tokens, so the cap is raised with it.
+      model: "claude-sonnet-5-5",
+      max_tokens: 16000,
       messages: [
         {
           role: "user",
@@ -272,8 +274,14 @@ ${itemsList}`,
   }
 
   const data = await res.json();
-  const text = data.content[0].text.trim();
   const stopReason = data.stop_reason;
+
+  // A decline is an HTTP 200 with stop_reason "refusal"; check it before reading content.
+  if (stopReason === "refusal") {
+    throw new Error(`Claude declined the request (${data.stop_details?.category || "no category"})`);
+  }
+  // The reply can begin with a thinking block, so read the text blocks by type, not position.
+  const text = data.content.filter((b) => b.type === "text").map((b) => b.text).join("").trim();
 
   if (stopReason === "max_tokens") {
     console.error("Response was truncated (hit max_tokens). Raw response:\n", text);
