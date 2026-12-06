@@ -1,5 +1,55 @@
 [
   {
+    "id": "205",
+    "title": "מיפוי שינויי המתילציה בדם: \"רעש\" אפיגנטי קשור לדלקתיות של הגיל ולתמותה",
+    "summary": "חוקרים השתמשו ברשת עצבית עמוקה כדי למיין יותר מ-800 אלף אתרי מתילציה ב-DNA מדם אנושי לעשרה דפוסי שינוי הקשורים לגיל. דפוס אחד תלוי בגנוטיפ ומצביע על מתווכים אפשריים של מחלות דלקתיות, השונים מאלה של שעוני הגיל הסיבתיים הקיימים. דפוס אחר, שמייצג \"רעש\" התלוי בגיל, נקשר לדלקתיות הקשורה בגיל ולתמותה מכל סיבה, ואלה קשרים סטטיסטיים בלבד. העבודה מעמיקה את ההבנה המכניסטית של שינויים אלה.",
+    "bottomLine": "מחקר בסיסי — עדיין אין המלצה מעשית",
+    "category": "גנטיקה",
+    "publishDate": "6 בדצמבר 2026",
+    "sourceUrl": "https://doi.org/10.1038/s41514-026-00575-3",
+    "abstract": "According to recent estimates, over 50% of the human DNA methylome (DNAm) in blood changes with age. These age-associated changes exhibit a significant diversity of patterns that have not yet been comprehensively characterized. Based on a priori knowledge, we here guide a deep-learning-based convolutional neural network to classify over 800,000 CpGs in blood into ten distinct age-related DNAm patterns, which we extensively characterize in relation to chromatin state, immune-cell composition, inflammaging, epigenetic clocks, genotype and clonal hematopoiesis. One pattern defined by methylation quantitative trait loci (mQTLs), in which the age association is genotype-specific, uncovers a number of potential DNAm mediators of inflammatory diseases that are distinct from those of existing causal clocks. Another pattern, representing age-dependent noise, is associated with inflammaging and all-cause mortality, and can be decomposed into a component driven by variation in the memory CD8+ T-cell fraction and another that is cell-type independent. In summary, by exposing and fully characterizing the diversity of age-related DNAm patterns in blood, we here improve our mechanistic understanding of these patterns."
+  },
+  {
+    "id": "204",
+    "title": "אריכות ימים בריאה: כך מתמודדות מדינות מפותחות עם הזדקנות האוכלוסייה",
+    "summary": "סקירה של מדיניות לאומית במדינות עשירות מצאה התאמה רחבה לעשור הבריאות להזדקנות של האו\"ם (2021–2030), לצד הבדלים משמעותיים ביישום. ארצות הברית מתמקדת ביעדי בריאות הציבור לעשר שנים, סינגפור הפכה מרכזי פנאי למרכזים רפואיים-חברתיים, והממלכה המאוחדת הציבה יעד שאפתני וקשה להשגה: הארכת תוחלת החיים הבריאים בחמש שנים עד 2035. אוסטרליה משלבת שיקולי אקלים ובריאות ושואפת לרפורמה בטיפול בקשישים. הסקירה עוסקת במדיניות ולא בניסוי בבני אדם.",
+    "bottomLine": "מחקר בסיסי — עדיין אין המלצה מעשית",
+    "category": "מחקר",
+    "publishDate": "6 בדצמבר 2026",
+    "sourceUrl": "https://doi.org/10.32687/0869-866x-2026-34-s2-1076-1082",
+    "abstract": "The concept of healthy longevity, which means an increase in the duration of a healthy, active life, and not just its duration, is becoming key to shaping policy on aging in developed countries. This review examines how individual high-income countries have conceptualized and implemented the principles of healthy longevity. The analysis shows a broad alignment of national strategies with the resolution of the United Nations Decade for Healthy Aging (2021-2030), however, significant differences in approaches to implementation are revealed. The United States focuses on ten-year goals for public health and community-based system transformation. Singapore has transformed its leisure centers into comprehensive medical and social centers. Spain demonstrates a high degree of convergence of regional approaches with the UN framework programmes, while the UK has set ambitious but difficult-to-achieve goals to increase healthy life expectancy by five years by 2035. Australia's approach is unique in that it is shaped by the integration of climate and health issues, as well as the need to reform the care system for the elderly. In all the countries reviewed, the concept of healthy longevity encompasses prevention, interagency coordination, reduction of health inequalities, and transformation of increased life expectancy into years of functional independence and high quality of life."
+  },
+  {
+    "id": "203",
+    "title": "סקר בקרב 848 מבוגרים: הגיל קשור לירידה בתפקוד הגופני, ולא בהכרח בבריאות הנפשית",
+    "summary": "מחקר חתך בקרב 848 מבוגרים בני 19 עד 91 בדק קשרים בין גיל לבין מדדי בריאות פיזית ונפשית שנמדדו בשאלונים. גיל מבוגר יותר נקשר לתפקוד גופני נמוך יותר, אך גם לציון גבוה יותר ברכיב הבריאות הנפשית ובאיכות התזונה. בגברים נמצא קשר שלילי בין גיל לבין צמיחה אישית ויחסים בין-אישיים, ובנשים לא נמצא קשר כזה, והירידה הקוגניטיבית נראתה במדגם כולו ובנשים. מדד הגיל הביולוגי PhenoAge הצביע על הערכת חסר של 3 עד 7 שנים במדגם הרוסי. כל אלה קשרים סטטיסטיים, והחוקרים מדגישים את הצורך להתחשב במין בפרשנות הנתונים.",
+    "bottomLine": "זהו מחקר תצפיתי ראשוני, ונדרש מחקר מבוקר לפני שמסיקים ממנו מסקנות לגבי הקורא.",
+    "category": "מחקר",
+    "publishDate": "6 בדצמבר 2026",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43142506/",
+    "abstract": "Aging is a heterogeneous, multicomponent process characterized by high individual variability. This study aimed to identify associations between age and health-related measures in a population-based sample of adults (n = 848, age range 19-91 years), with consideration of sex. The assessment battery included the SF-36, MoCA, PSS-10, SAN, HADS, ProZOZH, and PDQS questionnaires, as well as the biological age index PhenoAge. Older age was associated with lower physical functioning (PF: &#x3c1; = -0.41), and higher scores on the mental health component (MHsum: &#x3c1; = 0.21) and diet quality (PDQS: &#x3c1; = 0.24). Sex-specific patterns were observed: in men, age was negatively associated with personal growth (SG: &#x3c1; = -0.29) and interpersonal relations (IR: &#x3c1; = -0.20), whereas no significant associations were found in women. Cognitive performance declined with age in the overall sample and in women. The application of PhenoAge revealed a systematic underestimation of biological age by 3-7 years in the Russian sample. These findings highlight the need to account for sex when interpreting questionnaire-based data in aging research."
+  },
+  {
+    "id": "202",
+    "title": "תולעים וצמחי מרפא סיניים: סקירה מצאה הארכת חיים, אך לא תמיד שימור תפקוד",
+    "summary": "סקירה ביקורתית של 229 דוחות מחקר בתולעי המעבדה קנורהבדיטיס אלגנס בחנה תכשירים מהרפואה הסינית המסורתית. תכשירים שונים האריכו את תוחלת החיים של התולעים, אך רק בטווחי ריכוז מוגדרים. תוספת ההישרדות והעמידות ללחץ חריף לא תמיד ניבאו שימור של תפקוד מוטורי או קוגניטיבי בגיל מתקדם. התכשירים גם הפחיתו נזקים במודלים של מחלות ניווניות, ובדיקות גנטיות קישרו את ההשפעות למסלולים כמו אינסולין/IGF-1 ואוטופגיה. הסקירה מגדירה אותם כרמזים מבטיחים בלבד, וקובעת שקידומם דורש תכשירים מוגדרים כימית ומבחני ריכוז-תגובה.",
+    "bottomLine": "מחקר בסיסי — עדיין אין המלצה מעשית",
+    "category": "מחקר",
+    "publishDate": "6 בדצמבר 2026",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43143163/",
+    "abstract": "Classical traditional Chinese medicine (TCM) formulas and medicinal materials prescribed for forgetfulness, cognitive decline, and frailty are widely studied to clarify how their preparations preserve neural integrity and late-life function. To critically evaluate the potential of TCM interventions to mitigate age-related functional decline and neurodegeneration-related injury using Caenorhabditis elegans as an experimental platform. Searches across five databases through 11 July 2026 yielded a 229-report register (184 core or mixed TCM reports). Interventions were appraised by botanical provenance, preparation chemistry, dose design, phenotypic outcomes, and causal mechanistic tests, alongside independent dual coding of 40 sampled reports. Diverse TCM formulas, extracts, and constituents extend ordinary lifespan within defined concentration windows, although survival gains and acute stress resistance do not uniformly predict late-adult motor or cognitive preservation. Across disease models, active preparations mitigate toxin-induced deficits in dopaminergic and gamma-aminobutyric acid systems, modulate acetylcholinesterase activity and serotonin-challenge responses, and attenuate muscle amyloid-&#x3b2;, polyglutamine, or &#x3b1;-synuclein proteotoxicity. Improved redox balance and mitochondrial function commonly accompany these phenotypic benefits. Furthermore, mutant and RNA interference tests implicate insulin/insulin-like growth factor 1, mitogen-activated protein kinase, or autophagy-lysosome signaling in specific longevity and neuroprotective outcomes in an endpoint- and preparation-dependent manner. TCM preparations offer promising leads against age-related functional decline and proteotoxic neurodegeneration. Advancing these candidates requires pairing chemically defined preparations and concentration-response designs with causal genetic tests matched to the responding tissue and function."
+  },
+  {
+    "id": "201",
+    "title": "גלוקוזאמין ופרוגרסיה לדמנציה: קשר סטטיסטי, לא הוכחה לנזק",
+    "summary": "חוקרים מצאו קשר בין נטילת גלוקוזאמין, תוסף פופולרי לבריאות המפרקים, לבין סיכוי גבוה ב-25% להתקדם מירידה קוגניטיבית קלה לדמנציה. התקציר מצביע על תפקוד מטבולי לקוי שעשוי לתרום להתקדמות מחלת האלצהיימר, ושעשוי להיות מטרה לטיפול בעתיד. מדובר בקשר סטטיסטי בלבד, והתקציר אינו קובע שהתוסף גורם להתדרדרות.",
+    "bottomLine": "זהו ממצא ראשוני שמצביע על קשר בלבד, ונדרש מחקר מבוקר לפני שמסיקים מסקנות. מי שנוטל את התוסף וחושש יכול להתייעץ עם הרופא.",
+    "category": "מחקר",
+    "publishDate": "6 בדצמבר 2026",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+    "abstract": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression and could offer a new target for treatment."
+  },
+  {
     "id": "200",
     "title": "יוגה כתרגיל משלים להזדקנות בריאה: סקירה מדעית",
     "summary": "סקירה מדעית בוחנת ראיות לקשר בין יוגה והזדקנות בריאה. מחקרים מצביעים על יתרונות אפשריים באיזון, גמישות, כוח גפיים תחתונות, הליכה, לחץ דם, תפקודים קוגניטיביים מסוימים, רווחה נפשית ואיכות חיים. עם זאת, הראיות הטרוגניות ויוגה לא הוכיחה עדיפות עקבית על פני תוכניות פעילות גופנית אחרות. שיפורים בסמנים ביולוגיים לא מהווים הוכחה להאטה של הזדקנות ביולוגית או להארכת תוחלת חיים.",
