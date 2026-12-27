@@ -1,5 +1,55 @@
 [
   {
+    "id": "205",
+    "title": "פוליפנולים והזדקנות בריאה: מיפוי ספרות מדעית מצביע על מסלולים ביולוגיים אפשריים",
+    "summary": "זהו ניתוח ביבליומטרי וסקירה מסכמת של הספרות המדעית, ולא ניסוי בבני אדם. התקשורת הנפוצה ביותר שנמצאה בין קבוצות הפוליפנולים השונות נוגעת לעקה חמצונית ולדלקת כרונית. לצד זאת נמצאו קשרים ייחודיים לכל תת-קבוצה, למשל לתאים מזדקנים, לבריאות המוח, לבריאות העצם ולוויסות מטבולי, וגם קשרים לחיידקי המעיי. מדובר בקשרים בספרות המחקרית ובהצעת מסגרת מנגנונית, ולא בהוכחה שפוליפנולים גורמים להזדקנות בריאה.",
+    "bottomLine": "מחקר בסיסי — עדיין אין המלצה מעשית",
+    "category": "תזונה",
+    "publishDate": "27 בדצמבר 2026",
+    "sourceUrl": "https://doi.org/10.1039/d6fo04026h",
+    "abstract": "Polyphenol-rich foods have been consistently associated with improved healthspan and reduced risk of age-related diseases, yet the molecular mechanisms underlying these benefits remain incompletely integrated across polyphenol classes. This study provides a bibliometric and mechanistic synthesis of the most plausible pathways linking dietary polyphenols to healthy aging based on keyword co-occurrence network analyses. Across all major polyphenol groups, oxidative stress and chronic inflammation emerged as the most conserved biological processes, highlighting the maintenance of redox and inflammatory homeostasis as central mechanisms of geroprotection. However, important subclass-specific effects were identified. Flavonols and stilbenes were strongly associated with cellular senescence, lifespan regulation, epigenetic modulation, and other fundamental hallmarks of aging. Anthocyanins, flavanones, and flavones showed a predominant relationship with neuroprotection, cognitive function, and brain health, whereas isoflavones and lignans were characterized by phytoestrogenic and endocrine-related mechanisms linked to bone health, cardiometabolic regulation, and cancer prevention. Metabolic regulation also emerged as a recurrent theme, particularly for phenolic acids, which were closely associated with glucose homeostasis, insulin sensitivity, and obesity-related pathways. In addition, several polyphenol subclasses displayed strong links with gut microbiota-related processes, suggesting an important role for host-microbe interactions in mediating biological activity. Overall, the findings support the view that polyphenols act as multitarget modulators of healthy aging, influencing interconnected pathways including oxidative stress, inflammation, mitochondrial function, autophagy, cellular senescence, endocrine signaling, epigenetic regulation, neuroprotection, and cardiometabolic homeostasis. These results provide a mechanistic framework that helps explain the epidemiologi"
+  },
+  {
+    "id": "204",
+    "title": "תרכובת הדרגנין האריכה חיים ושיפרה מדדי בריאות בתולעים עגולות, באמצעות רשת נוגדי חמצון",
+    "summary": "במחקר בתולעים עגולות (נימטודות) הארכה התרכובת הדרגנין את תוחלת החיים ואת תקופת הבריאות. נצפו פחות הצטברות של ליפופוסצין (סימן לבלאי תאי), שמירה על תנועה בגיל מבוגר ועמידות גבוהה יותר לחום, לקרינת על-סגול ולחץ חמצוני. התרכובת גם הפחיתה את קצב השאיבה של הלוע, והחוקרים מעריכים שהיא פועלת במסלולים החופפים להגבלה קלורית. האפקט תלוי בחיישן האנרגיה aak-2 ובשני מסלולי נוגדי חמצון. הממצאים מתייחסים לתולעים בלבד, ולכן הם רק בסיס תאורטי לפיתוח עתידי.",
+    "bottomLine": "מחקר בסיסי — עדיין אין המלצה מעשית",
+    "category": "מחקר",
+    "publishDate": "27 בדצמבר 2026",
+    "sourceUrl": "https://doi.org/10.1039/d6fo02732f",
+    "abstract": "Hederagenin (HG) has been reported to regulate AMPK and other longevity-associated pathways, but its effects on aging remain unclear. This study used Caenorhabditis elegans as a model to investigate the anti-aging effects and underlying mechanisms of HG. HG treatment significantly extended nematode lifespan and healthspan, as evidenced by reduced lipofuscin accumulation and the maintenance of locomotor function in aged nematodes. HG also enhanced tolerance to heat stress, UV irradiation, and oxidative stress, concomitant with reductions in endogenous reactive oxygen species levels. HG significantly reduced pharyngeal pumping rate and failed to further extend lifespan in the genetic calorie restriction (CR) model (eat-2 mutant) or the pharmacological CR model (2-deoxyglucose treatment), suggesting that HG may act through longevity pathways that overlap with CR. Mutant experiments showed that HG-induced longevity depends on the energy sensor aak-2 and two downstream antioxidant pathways: the sek-1-skn-1 axis and the daf-16-sod-3 axis. In summary, HG enhances stress resistance and extends lifespan through an aak-2-coordinated antioxidant network, providing a theoretical basis for its development as an anti-aging candidate."
+  },
+  {
+    "id": "203",
+    "title": "מעבר לשאלה הרפואית: מסגרת אתית חדשה ל\"טיפול באריכות ימים\"",
+    "summary": "זהו מאמר רעיוני באתיקה סיעודית, לא מחקר שנערך בבני אדם, בבעלי חיים או בתאים. המחברים טוענים שמידע חיזוי אישי על הזדקנות בריאה מצריך התייחסות גם לערכים, ליחסים ולנסיבות החיים של האדם, ולא רק להיבט הרפואי. הם מציעים מושג של \"פעולתיות יחסית\" ושלוש התאמות בהשראת הטיפול הפליאטיבי: ראייה הוליסטית של מקבל הטיפול, הסכמה ומעורבות לאורך זמן, וליווי ייעודי בתחום אריכות הימים.",
+    "bottomLine": "מחקר בסיסי — עדיין אין המלצה מעשית",
+    "category": "מחקר",
+    "publishDate": "27 בדצמבר 2026",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43242098/",
+    "abstract": "Longevity care uses predictive and personalised health information to support healthy ageing, but the care such information may warrant can extend beyond clinical intervention. Medical actionability provides an evidence-sensitive basis for assessing clinical responses, yet its formal evaluative criteria do not systematically encompass the personal, relational, and temporal circumstances relevant to longevity care. We propose relational actionability as a conceptual extension of medical actionability, grounded in care ethics and relational autonomy. Through its horizontal and vertical dimensions, relational actionability broadens assessments of predictive information to consider recipients' values, relationships, available support, and evolving circumstances when determining what forms of professional care, if any, may be warranted. Drawing on palliative care as a practical reference, we propose three possible adaptations: a holistic conception of the care recipient, longitudinal consent and engagement, and dedicated longevity navigation. Relational actionability highlights the ethical significance of context-sensitive, continuing caring responsibilities and their implications for nursing ethics and service design."
+  },
+  {
+    "id": "202",
+    "title": "תרכובות טבעיות מכיסנים ימיים שיפרו זיכרון והפחיתו דלקת במוח של עכברים מבוגרים",
+    "summary": "במחקר בעכברים מבוגרים, תרכובות טבעיות מבעלי החיים הימיים הנקראים כיסנים שיפרו את הזיכרון, הפחיתו דלקת במוח והגבירו צמיחת שיער צעירה. החוקרים מעריכים שפלסמלוגנים עשויים לסייע בהיפוך ירידה קוגניטיבית הקשורה לגיל ולקדם התחדשות במוח. מדובר בהשערה בלבד, שנבדקה בעכברים ולא בבני אדם.",
+    "bottomLine": "מחקר בסיסי — עדיין אין המלצה מעשית",
+    "category": "מחקר",
+    "publishDate": "27 בדצמבר 2026",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+    "abstract": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration."
+  },
+  {
+    "id": "201",
+    "title": "במחקר בעכברים: מנגנון ניקוי טבעי במוח פינה רובדים הקשורים לאלצהיימר ושמר על התפקוד הקוגניטיבי",
+    "summary": "חוקרים זיהו מנגנון ניקוי טבעי במוח, שבעכברים סילק רובדים קיימים הקשורים לאלצהיימר ושמר על התפקוד הקוגניטיבי. המנגנון מסתמך על תאי התמיכה של המוח. הממצא עשוי לסלול את הדרך לטיפולים שינצלו את יכולותיהם, אך המחקר נערך בעכברים בלבד ולא נבדק בבני אדם.",
+    "bottomLine": "מחקר בסיסי — עדיין אין המלצה מעשית",
+    "category": "מחקר",
+    "publishDate": "27 בדצמבר 2026",
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+    "abstract": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells."
+  },
+  {
     "id": "200",
     "title": "יוגה כתרגיל משלים להזדקנות בריאה: סקירה מדעית",
     "summary": "סקירה מדעית בוחנת ראיות לקשר בין יוגה והזדקנות בריאה. מחקרים מצביעים על יתרונות אפשריים באיזון, גמישות, כוח גפיים תחתונות, הליכה, לחץ דם, תפקודים קוגניטיביים מסוימים, רווחה נפשית ואיכות חיים. עם זאת, הראיות הטרוגניות ויוגה לא הוכיחה עדיפות עקבית על פני תוכניות פעילות גופנית אחרות. שיפורים בסמנים ביולוגיים לא מהווים הוכחה להאטה של הזדקנות ביולוגית או להארכת תוחלת חיים.",
